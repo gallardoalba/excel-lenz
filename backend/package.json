@@ -17,7 +17,7 @@
     "better-sqlite3": "^13.0.1",
     "cors": "^2.8.5",
     "express": "^4.21.1",
-    "express-rate-limit": "^8.6.1",
+    "express-rate-limit": "^8.6.2",
     "helmet": "^8.3.0",
     "hyperformula": "^3.3.0",
     "ioredis": "^5.11.1",
