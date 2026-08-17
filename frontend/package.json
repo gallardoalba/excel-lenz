@@ -13,7 +13,7 @@
     "test:e2e:report": "playwright show-report"
   },
   "dependencies": {
-    "@sentry/react": "^10.69.0",
+    "@sentry/react": "^10.70.0",
     "canvas-confetti": "^1.9.4",
     "exceljs": "^4.4.0",
     "handsontable": "^18.0.0",
