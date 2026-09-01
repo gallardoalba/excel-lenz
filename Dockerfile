@@ -3,7 +3,7 @@
 # ═══════════════════════════════════════════════════════════
 
 # ── Stage 1: Frontend Build ─────────────────────────────
-FROM node:25-alpine AS frontend-build
+FROM node:26-alpine AS frontend-build
 WORKDIR /app/frontend
 COPY frontend/package*.json ./
 RUN npm ci
@@ -11,7 +11,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # ── Stage 2: Backend Build ──────────────────────────────
-FROM node:25-alpine AS backend-build
+FROM node:26-alpine AS backend-build
 RUN apk add --no-cache python3 make g++
 WORKDIR /app/backend
 COPY backend/package*.json ./
@@ -22,7 +22,7 @@ RUN npx tsc
 RUN npm prune --omit=dev
 
 # ── Stage 3: Production ─────────────────────────────────
-FROM node:25-alpine
+FROM node:26-alpine
 WORKDIR /app
 
 # sqlite CLI for analytics/debugging
